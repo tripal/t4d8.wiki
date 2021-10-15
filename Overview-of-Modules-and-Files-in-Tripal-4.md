@@ -26,12 +26,12 @@ This is meant to be the CORE/BASE of Tripal and contains a Drupal module of the 
 - `config`: contains our configuration variables, defaults and schema definitions to support them (implementation of the Drupal Configuration API).
     - `install`: contains configuration used on install of this module.
     - `schema`: contains variable type/schema definitions
-- `css`:
-- `images`:
-- `js`:
-- `miscellaneous`:
-    - `icons`:
-- `src`:
+- `css`: contains default styling for Tripal core functionality. This ensures styling if themes don't handle new classes/ids included in markup developed in this module.
+- `images`: contains images used for Tripal core functionality including icons and js assets.
+- `js`: includes any javascript scripts used by core Tripal functionality. These should be generic (not depend on other Tripal/Drupal submodules/functionality) and only affect markup/functionality developed in this module.
+- `miscellaneous`: this directory should likely disappear as it was added before the css/js/images directories.
+    - `icons`: contains all icons used for the Tripal administration toolbar.
+- `src`: contains implementations of the Drupal API for the development of core functionality.
     - `Access`:
     - `Annotation`:
     - `api`:
@@ -50,8 +50,8 @@ This is meant to be the CORE/BASE of Tripal and contains a Drupal module of the 
     - `TripalVocabHtmlRouteProvider.php`:
     - `TripalVocabSpaceHtmlRouteProvider.php`:
     - `TripalVocabTranslationHandler.php`:
-- `templates`:
-- `tests`:
+- `templates`: contains TWID templates for various content provided by the module.
+- `tests`: contains our core/base testing suite.
     - `src`:
 - `drush.services.yml`:
 - `LICENSE.txt`:
