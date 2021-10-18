@@ -3,7 +3,7 @@ This is the location for active development of design documentation for Tripal v
 
 # Table of Contents
 - Overview
-    - [Authors](Overview/Authors.md)
+    - [Authors](Overview/Authors)
     - Functional Description
     - Goals and Milestones
     - Prioritization
