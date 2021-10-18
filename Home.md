@@ -3,11 +3,11 @@ This is the location for active development of design documentation for Tripal v
 
 # Table of Contents
 - Overview
-    - [Authors](Authors.md)
+    - [Authors](Overview/Authors.md)
     - Functional Description
     - Goals and Milestones
     - Prioritization
-    - Timeline
+    - [Timeline](Overview/Timeline.md)
     - Who is doing what?
 - Help
     - How to create a simple Drupal 9 module
